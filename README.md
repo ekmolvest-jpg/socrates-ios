@@ -1,2 +1,2 @@
-# Socrates iOS 0.1.0
-Prototype for iOS 16+, arm64, re-sign using Feather. Persistent WebKit data store; provider-specific login and voice availability require device testing. No custom lion art yet. Background lock destroys web view; drafts may be lost.
+# Сократ · Obsidian — iOS
+Первая тестовая версия 0.1.0. GitHub Actions собирает неподписанный IPA для физического iPhone (iOS 16+). Скачайте ZIP артефакта, извлеките IPA и подпишите в Feather своим действующим сертификатом и подходящим provisioning profile. Сохраняйте идентификатор приложения и команду подписи при обновлении. Авторизация хранится в постоянном WKWebsiteDataStore; доступность веб-входа и голосовых функций зависит от провайдера. Проверка на устройстве обязательна. Золотой лев, Pepper, геолокация и расширенная работа с файлами пока не перенесены. Android не затрагивается.
