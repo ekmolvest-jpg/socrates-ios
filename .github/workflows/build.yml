@@ -1,0 +1,31 @@
+name: Build iPhone IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Compile device IPA
+        run: |
+          set -eu
+          APP="$PWD/Payload/Socrates.app"
+          mkdir -p "$APP"
+          SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
+          xcrun --sdk iphoneos swiftc -target arm64-apple-ios16.0 -sdk "$SDK" -O -parse-as-library Sources/Socrates.swift -o "$APP/Socrates" -framework UIKit -framework WebKit -framework LocalAuthentication -framework CoreLocation
+          cp Sources/Info.plist "$APP/Info.plist"
+          plutil -lint "$APP/Info.plist"
+          file "$APP/Socrates"
+          codesign --force --sign - "$APP"
+          codesign --verify "$APP"
+          zip -qr Socrates-iOS-0.1.0.ipa Payload
+          unzip -t Socrates-iOS-0.1.0.ipa
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Socrates-iOS-0.1.0-Feather
+          path: Socrates-iOS-0.1.0.ipa
+          if-no-files-found: error

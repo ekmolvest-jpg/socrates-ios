@@ -1,2 +1,2 @@
-# socrates-ios
-Socrates Obsidian for iPhone
+# Socrates iOS 0.1.0
+Prototype for iOS 16+, arm64, re-sign using Feather. Persistent WebKit data store; provider-specific login and voice availability require device testing. No custom lion art yet. Background lock destroys web view; drafts may be lost.

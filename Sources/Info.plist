@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Socrates</string>
+<key>CFBundleDisplayName</key><string>Сократ</string>
+<key>CFBundleIdentifier</key><string>personal.socrates.obsidian</string>
+<key>CFBundleExecutable</key><string>Socrates</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>MinimumOSVersion</key><string>16.0</string>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>UIDeviceFamily</key><array><integer>1</integer></array>
+<key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
+<key>NSFaceIDUsageDescription</key><string>Разблокировка Сократа</string>
+<key>NSMicrophoneUsageDescription</key><string>Голосовое общение</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>Геопозиция по запросу</string>
+<key>UILaunchScreen</key><dict/>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+</dict></plist>
